@@ -4,9 +4,9 @@
   "description": "Express API starter with TypeScript and Sequelize",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "node init && tsx watch src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
     "check": "tsc --noEmit"
   },
   "repository": {
@@ -29,6 +29,7 @@
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "mysql2": "^3.22.2",
+    "node-fetch": "^3.3.2",
     "sequelize": "^6.37.8",
     "sqlite3": "^6.0.1"
   },
